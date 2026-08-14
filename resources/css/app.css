@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Dashboard Styles */
+.dashboard-title {
+    font-weight: 700;
+    color: #1e1e2f;
+    font-size: 2rem;
+}
+
+.btn-add-service {
+    background: #28a745;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+.btn-add-service:hover {
+    background: #218838;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.no-service {
+    font-size: 1.2rem;
+    color: #6c757d;
+}
+
+/* Card */
+.service-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+}
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-title {
+    font-weight: 600;
+    color: #333;
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+.service-description {
+    flex-grow: 1;
+    color: #6c757d;
+    font-size: 0.95rem;
+}
+.service-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #28a745;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+/* Actions */
+.service-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.btn-edit, .btn-delete {
+    flex: 1;
+    text-align: center;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+    color: white;
+}
+
+.btn-edit {
+    background-color: #007bff;
+}
+.btn-edit:hover {
+    background-color: #0069d9;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+}
+.btn-delete:hover {
+    background-color: #c82333;
+}
